@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootMainFrame"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#060911">
+
+    <LinearLayout
+        android:id="@+id/rootMain"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#060911">
+
+        <!-- Header -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingLeft="14dp"
+            android:paddingRight="12dp"
+            android:paddingTop="11dp"
+            android:paddingBottom="10dp"
+            android:background="#0D1322">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_fbv3_logo"
+                android:layout_marginRight="10dp"
+                android:contentDescription="FB V3" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/tvTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="FB V3 Pro"
+                    android:textColor="#F8FAFC"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false" />
+                <TextView
+                    android:id="@+id/tvSub"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Via-Chrome • 0/10 Active"
+                    android:textColor="#38BDF8"
+                    android:textSize="11sp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:layout_marginTop="2dp"
+                    android:includeFontPadding="false" />
+            </LinearLayout>
+
+            <ImageButton android:id="@+id/btnTopSlots" android:layout_width="36dp" android:layout_height="36dp" android:src="@drawable/ic_slots" android:padding="8dp" android:scaleType="fitCenter" android:background="@drawable/bg_btn_surface" android:layout_marginRight="6dp" android:contentDescription="Slots" />
+            <ImageButton android:id="@+id/btnTopSelect" android:layout_width="36dp" android:layout_height="36dp" android:src="@drawable/ic_check_box" android:padding="8dp" android:scaleType="fitCenter" android:background="@drawable/bg_btn_surface" android:layout_marginRight="6dp" android:contentDescription="Bulk" />
+            <ImageButton android:id="@+id/btnTopJson" android:layout_width="36dp" android:layout_height="36dp" android:src="@drawable/ic_json" android:padding="8dp" android:scaleType="fitCenter" android:background="@drawable/bg_btn_surface" android:layout_marginRight="6dp" android:contentDescription="JSON" />
+            <ImageButton android:id="@+id/btnTopTrash" android:layout_width="36dp" android:layout_height="36dp" android:src="@drawable/ic_trash" android:padding="8dp" android:scaleType="fitCenter" android:background="@drawable/bg_btn_surface" android:contentDescription="Trash" />
+        </LinearLayout>
+
+        <!-- TAB 0: PROFILES -->
+        <LinearLayout
+            android:id="@+id/viewProfiles"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:paddingTop="10dp">
+
+            <!-- 4 Crisp Stat Tiles (Single-line, zero wrapping!) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+                <LinearLayout android:id="@+id/boxTotal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingTop="8dp" android:paddingBottom="8dp" android:paddingLeft="3dp" android:paddingRight="3dp" android:layout_marginRight="6dp" android:background="@drawable/bg_btn_surface">
+                    <TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#F8FAFC" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total" android:textColor="#94A3B8" android:textSize="10.5sp" android:maxLines="1" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/boxRunning" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingTop="8dp" android:paddingBottom="8dp" android:paddingLeft="3dp" android:paddingRight="3dp" android:layout_marginRight="6dp" android:background="@drawable/bg_btn_surface">
+                    <TextView android:id="@+id/tvRunning" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#00E5A3" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Running" android:textColor="#94A3B8" android:textSize="10.5sp" android:maxLines="1" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/boxLive" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingTop="8dp" android:paddingBottom="8dp" android:paddingLeft="3dp" android:paddingRight="3dp" android:layout_marginRight="6dp" android:background="@drawable/bg_btn_surface">
+                    <TextView android:id="@+id/tvLive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#38BDF8" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Live" android:textColor="#94A3B8" android:textSize="10.5sp" android:maxLines="1" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/boxBanned" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingTop="8dp" android:paddingBottom="8dp" android:paddingLeft="3dp" android:paddingRight="3dp" android:background="@drawable/bg_btn_surface">
+                    <TextView android:id="@+id/tvBanned" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#FB7185" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Banned" android:textColor="#94A3B8" android:textSize="10.5sp" android:maxLines="1" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Search + New Profile -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp">
+                <EditText
+                    android:id="@+id/etSearch"
+                    android:layout_width="0dp"
+                    android:layout_height="42dp"
+                    android:layout_weight="1"
+                    android:hint="Search name, UID, email, proxy..."
+                    android:textColor="#F8FAFC"
+                    android:textColorHint="#64748B"
+                    android:textSize="13sp"
+                    android:singleLine="true"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="12dp"
+                    android:background="@drawable/bg_input_glass" />
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnNewProfile"
+                    android:layout_width="wrap_content"
+                    android:layout_height="42dp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:layout_marginLeft="8dp"
+                    android:text="+ New"
+                    android:textAllCaps="false"
+                    android:textColor="#04131C"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:includeFontPadding="false"
+                    android:background="@drawable/bg_btn_run" />
+            </LinearLayout>
+
+            <!-- Folder Strip -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+                <HorizontalScrollView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:scrollbars="none">
+                    <LinearLayout android:id="@+id/folderStrip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" />
+                </HorizontalScrollView>
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnFolderMenu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="33dp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp"
+                    android:paddingLeft="12dp"
+                    android:paddingRight="12dp"
+                    android:layout_marginLeft="6dp"
+                    android:text="Folders"
+                    android:textAllCaps="false"
+                    android:textColor="#F6C95E"
+                    android:textSize="11.5sp"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:includeFontPadding="false"
+                    android:background="@drawable/bg_btn_cookie" />
+            </LinearLayout>
+
+            <!-- Bulk Sheet Bar (AppCompatButtons -> Zero clipping!) -->
+            <LinearLayout
+                android:id="@+id/bulkBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:visibility="gone"
+                android:padding="7dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_btn_surface">
+                <TextView android:id="@+id/tvBulkCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#00E5A3" android:textSize="12sp" android:textStyle="bold" android:layout_marginRight="7dp" />
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnBulkAll" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="0.8" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="All" android:textAllCaps="false" android:textColor="#FFF" android:textSize="11.5sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_shield" />
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnBulkEdit" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1.15" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="Actions" android:textAllCaps="false" android:textColor="#111827" android:textSize="11.5sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_gold" />
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnBulkSheet" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1.25" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="Import/Exp" android:textAllCaps="false" android:textColor="#04131C" android:textSize="11sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_run" />
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnBulkCheck" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="0.95" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="Check" android:textAllCaps="false" android:textColor="#FFF" android:textSize="11.5sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:background="@drawable/bg_btn_2fa" />
+            </LinearLayout>
+
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+                android:id="@+id/swipe"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvProfiles"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:paddingBottom="105dp" />
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        </LinearLayout>
+
+        <!-- TAB 1: STUDIO (paddingBottom INSIDE LinearLayout so bottom card never hides under dock!) -->
+        <ScrollView android:id="@+id/viewStudio" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:visibility="gone">
+            <LinearLayout android:id="@+id/studioContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingLeft="12dp" android:paddingRight="12dp" android:paddingTop="12dp" android:paddingBottom="110dp" />
+        </ScrollView>
+
+        <!-- TAB 2: CLOUD & BACKUP -->
+        <ScrollView android:id="@+id/viewCloud" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:visibility="gone">
+            <LinearLayout android:id="@+id/cloudContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingLeft="12dp" android:paddingRight="12dp" android:paddingTop="12dp" android:paddingBottom="110dp" />
+        </ScrollView>
+
+        <!-- TAB 3: SETTINGS & THEMES -->
+        <ScrollView android:id="@+id/viewSettings" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:visibility="gone">
+            <LinearLayout android:id="@+id/settingsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingLeft="12dp" android:paddingRight="12dp" android:paddingTop="12dp" android:paddingBottom="110dp" />
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- TELEGRAM iOS FLOATING GLASS DOCK -->
+    <LinearLayout
+        android:id="@+id/tgGlassDock"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_gravity="bottom"
+        android:layout_marginLeft="14dp"
+        android:layout_marginRight="14dp"
+        android:layout_marginBottom="14dp"
+        android:padding="5dp"
+        android:elevation="16dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_glass_dock">
+
+        <LinearLayout android:id="@+id/navProfiles" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="@drawable/bg_dock_active">
+            <ImageView android:id="@+id/icNav0" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_profiles" />
+            <TextView android:id="@+id/txNav0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Profiles" android:textColor="#38BDF8" android:textSize="10.5sp" android:textStyle="bold" android:layout_marginTop="2dp" android:includeFontPadding="false" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navStudio" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <ImageView android:id="@+id/icNav1" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_studio" />
+            <TextView android:id="@+id/txNav1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Studio" android:textColor="#94A3B8" android:textSize="10.5sp" android:textStyle="bold" android:layout_marginTop="2dp" android:includeFontPadding="false" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navCloud" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <ImageView android:id="@+id/icNav2" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_cloud" />
+            <TextView android:id="@+id/txNav2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cloud" android:textColor="#94A3B8" android:textSize="10.5sp" android:textStyle="bold" android:layout_marginTop="2dp" android:includeFontPadding="false" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navSettings" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <ImageView android:id="@+id/icNav3" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_settings" />
+            <TextView android:id="@+id/txNav3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings" android:textColor="#94A3B8" android:textSize="10.5sp" android:textStyle="bold" android:layout_marginTop="2dp" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout android:id="@+id/rimLightOverlayMain" android:layout_width="match_parent" android:layout_height="match_parent" android:clickable="false" android:focusable="false" />
+</FrameLayout>

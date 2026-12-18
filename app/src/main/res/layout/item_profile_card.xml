@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="13dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_card_glass">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <CheckBox android:id="@+id/cbSelect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" android:layout_marginRight="6dp" />
+
+        <TextView
+            android:id="@+id/tvAvatar"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:gravity="center"
+            android:text="FB"
+            android:textColor="#F6C95E"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/bg_btn_surface" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <TextView
+                    android:id="@+id/tvTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="1. FB-V3 #1"
+                    android:textColor="#F8FAFC"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false" />
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="● Ready"
+                    android:textColor="#38BDF8"
+                    android:textSize="10.5sp"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:layout_marginLeft="6dp"
+                    android:includeFontPadding="false" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BALANCED • Direct • FB Pages"
+                android:textColor="#94A3B8"
+                android:textSize="11sp"
+                android:layout_marginTop="3dp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:includeFontPadding="false" />
+
+            <TextView
+                android:id="@+id/tvLastUsed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Opened: Never • Runs: 0"
+                android:textColor="#64748B"
+                android:textSize="10sp"
+                android:layout_marginTop="2dp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnMore"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginLeft="6dp"
+            android:src="@drawable/ic_more"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:background="@drawable/bg_btn_surface"
+            android:contentDescription="Menu" />
+    </LinearLayout>
+
+    <!-- CRISP DISTINCT-COLORED AppCompatButtons (ZERO CLIPPING!) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="10dp">
+
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnCookies" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1.15" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="Cookies" android:textAllCaps="false" android:textColor="#F6C95E" android:textSize="11.2sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_cookie" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnShield" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1.0" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="Shield" android:textAllCaps="false" android:textColor="#93C5FD" android:textSize="11.2sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_shield" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btn2fa" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="0.78" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="2FA" android:textAllCaps="false" android:textColor="#E9D5FF" android:textSize="11.2sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_2fa" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnStop" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="0.88" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="Stop" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="11.2sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:visibility="gone" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_stop" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnOpen" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1.08" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="Run" android:textAllCaps="false" android:textColor="#04131C" android:textSize="11.8sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false" android:background="@drawable/bg_btn_run" />
+    </LinearLayout>
+</LinearLayout>

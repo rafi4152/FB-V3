@@ -1,0 +1,55 @@
+{
+  "version": "FB-V3.2-Via",
+  "sites": [
+    {
+      "title": "FB Mobile",
+      "url": "https://m.facebook.com/",
+      "color": "#1877F2"
+    },
+    {
+      "title": "FB Web PC",
+      "url": "https://web.facebook.com/",
+      "color": "#2563EB"
+    },
+    {
+      "title": "Biz Suite",
+      "url": "https://business.facebook.com/",
+      "color": "#7C3AED"
+    },
+    {
+      "title": "Reels",
+      "url": "https://www.facebook.com/reel/",
+      "color": "#DB2777"
+    },
+    {
+      "title": "Limited FB",
+      "url": "https://limited.facebook.com/",
+      "color": "#059669"
+    },
+    {
+      "title": "Secure FB",
+      "url": "https://secure.facebook.com/",
+      "color": "#0284C7"
+    },
+    {
+      "title": "Create Page",
+      "url": "https://www.facebook.com/pages/creation/",
+      "color": "#D97706"
+    },
+    {
+      "title": "PixelScan FP",
+      "url": "https://pixelscan.net/fingerprint",
+      "color": "#E11D48"
+    },
+    {
+      "title": "Whoer IP",
+      "url": "https://whoer.net/",
+      "color": "#10B981"
+    },
+    {
+      "title": "FB Reg",
+      "url": "https://m.facebook.com/reg/",
+      "color": "#0D9488"
+    }
+  ]
+}

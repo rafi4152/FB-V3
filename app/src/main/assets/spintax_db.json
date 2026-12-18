@@ -1,0 +1,69 @@
+{
+  "hooks": [
+    "{Wait till the end|Watch the last 3 seconds|You won't believe what happened next} {😱|🔥|⚡} {Full clip|Uncut version} {below|in bio} 👇",
+    "{POV:|Real talk:|Nobody talks about this:} {this changed everything|I watched this 5 times|still speechless} {🤯|🔥}👇",
+    "{Stop scrolling|Hold on|Look closely at this} {👀|⚡} — {full drop|full link} {is live now|right here} 👇",
+    "{Deleted everywhere else|Before it gets taken down|Rare drop} {🚨|🔥} {grab it fast|check below} 👇",
+    "{Most people missed this|Only real ones know this} {💎|⚡} {full pack|full video} {below|in comments} 👇"
+  ],
+  "replies": [
+    "{Full link is right here|Check the full clip here|Dropped the uncut version here} {👇|🔥}",
+    "{Wait till you see part 2|The full version is crazy} {😱|⚡} 👇",
+    "{Saved it before it got deleted|Here is the direct link} {✅|🔥} 👇",
+    "{100% worth watching|Don't miss this one} {🚀|👀} 👇"
+  ],
+  "first_names": [
+    "Liam","Noah","Ethan","Lucas","Mason","Logan","Aiden","Caleb","Owen","Wyatt",
+    "Maya","Chloe","Sofia","Aria","Nora","Elena","Zoe","Hannah","Layla","Ruby",
+    "Julian","Leo","Ezra","Hudson","Asher","Grayson","Levi","Mateo","Jack","Daniel",
+    "Henry","Sebastian","Carter","Jayden","Luke","Dylan","Gabriel","Isaac","Anthony","Nolan",
+    "Arafat","Tanvir","Sabbir","Nayeem","Rayan","Shakil","Mehedi","Tariq","Zayed","Farhan",
+    "Nusrat","Sadia","Jannat","Tania","Mitu","Farhana","Samia","Raisa","Maliha","Sumaiya",
+    "Aria","Chloe","Luna","Stella","Hazel","Violet","Aurora","Savannah","Audrey","Brooklyn",
+    "Bella","Claire","Skylar","Lucy","Paisley","Everly","Anna","Caroline","Nova","Genesis"
+  ],
+  "last_names": [
+    "Carter","Brooks","Hayes","Reed","Parker","Cooper","Morgan","Bennett","Foster","Gray",
+    "Turner","Mitchell","Collins","Ward","Bell","Murphy","Rivera","Cook","Bailey","Price",
+    "Richardson","Cox","Howard","Torres","Peterson","Ramirez","James","Watson","Kelly","Sanders",
+    "Ross","Henderson","Coleman","Jenkins","Perry","Powell","Long","Patterson","Hughes","Flores",
+    "Hasan","Ahmed","Islam","Rashid","Hossain","Chowdhury","Khan","Uddin","Sarkar","Talukder",
+    "Bhuiyan","Majumder","Siddiqui","Patwary","Mahmud","Karim","Akter","Jahan","Begum","Alam",
+    "Silva","Vega","Diaz","Kaur","Malik","Moreau","Laurent","Weber","Keller","Fischer",
+    "Rossi","Russo","Ferrari","Esposito","Bianchi","Romano","Colombo","Ricci","Marino","Greco"
+  ],
+  "niches": [
+    "Tech & AI Insider","Web3 & Crypto Alpha","Global Breaking Clips","Viral Sports Highlights",
+    "Cinema & Edit Studio","Startup & SaaS Hacks","Finance & Market Pulse","Gaming & Esports Hub",
+    "Luxury & Supercar Daily","Gadget & Mobile Lab","Street Food & Travel","Motivation & Hustle",
+    "Digital Marketing Pro","Cloud & Dev Tips","Space & Science Facts","Design & 3D Art",
+    "Music & Beat Drops","Fitness & Mindset","E-Commerce Deals","Cybersecurity Watch",
+    "Photography & Reels","Auto & Motorsport","World Economy News","App & Tool Reviews",
+    "Anime & Pop Culture","Comedy & Skits","History & Mysteries","Real Estate & Wealth",
+    "Productivity Systems","Future Tech Trends","Daily Viral Radar","Creator Economy",
+    "Mobile Gaming Clips","Smart Home & Gear","Minimalist Lifestyle","Night Drive Vibes",
+    "Entrepreneur Stories","Global Football Live","Formula 1 Telemetry","AI Video Lab"
+  ],
+  "cities": [
+    "New York, USA","London, UK","Toronto, Canada","Sydney, Australia","Singapore",
+    "Dubai, UAE","Tokyo, Japan","Berlin, Germany","Paris, France","Amsterdam, NL",
+    "Dhaka, BD","Sylhet, BD","Chattogram, BD","Austin, USA","Miami, USA",
+    "Los Angeles, USA","Chicago, USA","Seattle, USA","Boston, USA","Denver, USA",
+    "Manchester, UK","Birmingham, UK","Dublin, Ireland","Zurich, Switzerland","Stockholm, Sweden",
+    "Oslo, Norway","Madrid, Spain","Barcelona, Spain","Milan, Italy","Rome, Italy",
+    "Seoul, South Korea","Kuala Lumpur, MY","Bangkok, Thailand","Jakarta, ID","Manila, PH",
+    "Riyadh, KSA","Doha, Qatar","Istanbul, Turkey","Sao Paulo, Brazil","Mexico City, MX"
+  ],
+  "bios": [
+    "Curating the internet's sharpest clips & daily alpha ⚡ | DMs open",
+    "Building in public • Tech, AI & viral stories 🚀 | Follow for daily drops",
+    "Tracking global trends before they hit mainstream 🔥 | Link below 👇",
+    "Digital creator & visual storyteller 🎬 | 100% unfiltered feed",
+    "Exploring future tech, finance & high-signal threads 💎",
+    "Your daily dose of viral moments & smart tools ⚡👇",
+    "Night owl • Tech enthusiast • Sharing what actually works 🚀",
+    "Independent curator | Cinema, culture & breaking clips 🌍",
+    "Turning ideas into digital assets 💻 | Stay tuned",
+    "High-signal updates only • No noise 🎯 | Check pinned"
+  ]
+}
